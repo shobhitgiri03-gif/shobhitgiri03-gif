@@ -1,16 +1,34 @@
-## Hi there 👋
+# 👋 Hi, I'm Shobhit Giri
 
-<!--
-**shobhitgiri03-gif/shobhitgiri03-gif** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+### 💻 Aspiring Web Developer
 
-Here are some ideas to get you started:
+I'm a beginner web developer passionate about creating responsive websites and learning new technologies.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+- 🌱 Currently learning JavaScript
+- 💻 Working with PHP and MySQL
+- 🎯 Improving my web development skills
+- 🚀 Building practical web development projects
+
+### 🛠️ Technologies & Skills
+
+- HTML5
+- CSS3
+- Bootstrap 5
+- PHP
+- MySQL
+- JavaScript (Learning)
+
+### 📂 My Projects
+
+- **IICT Computer Classes** – Educational website with student registration and management.
+- **Naveen Enterprises** – Business website with product gallery and admin panel.
+- **Student Management System** – Student record management project.
+
+### 🎯 My Goal
+
+To become a professional Full Stack Web Developer by continuously learning and building real-world projects.
+
+### 📫 Connect With Me
+
+- GitHub: [@shobhitgiri03-gif](https://github.com/shobhitgiri03-gif)
+- Email: shobhitgiri03@gmail.com
